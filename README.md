@@ -39,6 +39,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [RMSProp Optimizer (Single Update Step)](https://www.tensortonic.com/problems/rmsprop-optimizer?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement one RMSProp update in NumPy using an exponential squared-gradient average and adaptive scaling. |
 | [Implement Sigmoid in NumPy](https://www.tensortonic.com/problems/sigmoid-numpy?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a vectorized sigmoid activation in NumPy for scalars, lists, vectors, and matrices, including large positive and negative inputs. |
 | [Value Iteration Step](https://www.tensortonic.com/problems/value-iteration-step?utm_source=github&utm_medium=community&utm_campaign=solutions) | Perform one Bellman optimality update across states and actions for a tabular Markov decision process. |
+| [Warmup + Linear Decay LR Schedule](https://www.tensortonic.com/problems/warmup-decay-lr?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute a learning-rate schedule with linear warmup followed by linear decay across training steps. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/thebrickochet?utm_source=github&utm_medium=community&utm_campaign=solutions)
 <!-- tensortonic:end -->
